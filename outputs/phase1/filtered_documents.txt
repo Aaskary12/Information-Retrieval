@@ -1,0 +1,70 @@
+---
+
+Document ID: 1
+
+Tokens:
+correlation maternal fetal plasma levels glucose free fatty acids correlation coefficients determined levels glucose ffa maternal fetal plasma collected delivery significant correlations obtained maternal fetal glucose levels maternal fetal ffa levels size correlation coefficients slopes regression lines appears fetal plasma glucose level delivery strongly dependent maternal level whereas fetal ffa level delivery slightly dependent maternal level
+
+---
+
+Document ID: 2
+
+Tokens:
+changes nucleic acid phospholipid levels livers course fetal postnatal development followed evolution dna rna pl livers rat foeti removed fifteenth twenty first day gestation young rats newly born weaning observe following facts dna concentration ug p th day decreases th day until reaches value ug days weaning rna concentration ug p th day decreases period pl concentration low th day foetal life ug increases abruptly birth ratios rna cyto dna pl cyto dna increase regularly th day foetal life nuclear rna pl contents high throughout development results enable us characterize three stages development rat liver th day th day foetal life stage growth hyperplasia hypertrophy th day foetal life rd day post natal life stage cellular reorganisation rd day post natal life stage growth hyperplasia hypertrophy
+
+---
+
+Document ID: 3
+
+Tokens:
+surfactant fetal lamb tracheal fluid lambs delivered cesarean section intact fetal circulation fluid filling trachea analysis revealed fluid contained material high surface activity lambs delivered near term less surface activity premature lambs administration per cent oxygen ewe hour prior delivery alter surfactant properties fetal tracheal fluid two analyses fetal tracheal fluid revealed contain mg lipid per ml per cent phospholipid part active component surfactant investigations reported offer model research possible intrauterine factors pathogenesis hyaline membrane disease
+
+---
+
+Document ID: 4
+
+Tokens:
+placental cord blood lipids comparison set double ovum twins stillborn live born determinations phospholipid total free cholesterol triglyceride nefa made placental tissue cord blood set double ovum twins one stillborn one live born similarities occurred fractions studied except cord blood triglyceride nefa levels serum stillborn infant contained one third triglyceride times nefa live born infant phospholipid content total lipid content stillbirth placenta highest studied laboratory includes determinations live births suggestion made increased lipoprotein lipase activity cord blood accompany intrauterine fetal death
+
+---
+
+Document ID: 5
+
+Tokens:
+free fatty acid concentration maternal plasma fetal body fat content subcutaneous injection u s p units heparin female sprague dawley rats produced large sustained elevations plasma free fatty acids significant change blood glucose group pregnant rats received injections heparin times daily throughout pregnancy fetuses mothers group days gestation significantly body fat fetuses uninjected mothers hypothesis presented maternal free fatty acid concentration part determines fetal fat accumulation proposed body composition changes noted babies mothers diabetes ascribed abnormally high maternal plasma free fatty acid concentrations
+
+---
+
+Document ID: 6
+
+Tokens:
+concentration non esterified fatty acids maternal fetal plasma intact alloxan diabetic x ray irradiated rats determinations non esterified fatty acids plasma pregnant rats showed exist increases concentrations depending pregnancy period th nd day pregnancy fetal plasma concentrations non esterified fatty acids amounted per cent maternal values alloxan diabetes produced days prior test concentration maternal plasma increased three fivefold while time significant rise absent fetal plasma slightly increased average values whole body x ray exposures dose r dose output r min non pregnant female pregnant rats beginning th day pregnancy result changes concentration non esterified fatty acids immediately irradiation
+
+---
+
+Document ID: 7
+
+Tokens:
+lipid metabolism toxemia normal pregnancy amount fatty acid composition total lipid extract serum examined normal pregnant women first second third trimesters early postpartum period patients mild severe preeclampsia essential hypertension placentas term examined total lipid fatty acid composition normal women total serum lipid increased pregnancy rise less pronounced preeclampsia hypertension serum palmitate mildly significantly elevated preeclampsia total lipid arachidonic acid elevated placentas preeclamptic women findings compared obtained animals developing eclampsia experimental basis
+
+---
+
+Document ID: 8
+
+Tokens:
+essential fatty acids acids trans configuration subcutaneous visceral fat newborn made investigation subcutaneous visceral fat newborn estimated contents linolic linolenic acid acids trans configuration spectrophotometrically able show penetration acids placental barrier essential fatty acid contents fat newborn low immature ones g rising trend
+
+---
+
+Document ID: 9
+
+Tokens:
+acetoacetate formation livers human fetuses aged weeks slices homogenates livers human fetuses aged weeks low rate acetoacetate formation raised addition acetate octanoate incubation medium possible demonstrate acetoacetate formation isolated liver mitochondria week old fetuses probably mitochondria injured isolation
+
+---
+
+Document ID: 10
+
+Tokens:
+changes blood glucose non esterified fatty acids foetal newborn lamb injection adrenaline changes blood glucose non esterified fatty acids intravenous adrenaline measured foetal newborn adult sheep foetus immediately birth little increase either blood glucose non esterified fatty acids adrenaline response blood glucose adrenaline reached adult levels twenty four hours age response non esterifi ed fatty acids adrenaline increased gradually first week
+

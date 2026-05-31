@@ -1,0 +1,16 @@
+PHASE 1 STATISTICS
+==================
+
+Total Documents:
+1033
+
+Stopwords Loaded:
+141
+
+Unique Terms Before Stopword Removal: 12609
+
+Unique Terms After Stopword Removal: 12478
+
+Terms Removed: 131
+
+Reduction Percentage: 1.04 %
